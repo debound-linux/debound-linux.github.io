@@ -1,0 +1,13 @@
+{
+  "name": "nano",
+  "version": "8.4-1",
+  "description": "small, friendly text editor inspired by Pico",
+  "depends": [
+    "libc6",
+    "libncursesw6",
+    "libtinfo6"
+  ],
+  "url": "https://github.com/debound-linux/nano/releases/download/8.4-1/nano-8.4-1.dpk.tar.gz",
+  "signature": "D8T7AgUW3/E6k4uqzyM9dlx/Xr5LpFjSd821k90s/YCb5IqKfGs5BJmxHWpwK/4LKu5BdplZqe7AXJmP0Gh0AA==",
+  "source": "https://deb.debian.org/debian/pool/main/n/nano/"
+}
