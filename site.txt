@@ -2,7 +2,7 @@
                     DEBOUND LINUX (TEXT EDITION)
 ============================================================
 
-A lightweight Linux distribution designed to revive old and
+An Upcoming, lightweight Linux distribution designed to revive old and
 low-spec computers from the 90s and early 2000s. Debound Linux
 focuses on simplicity, speed, and minimalism.
 
@@ -49,7 +49,7 @@ REPOSITORY BROWSERS
 ------------------------------------------------------------
 
 Lite Repo Browser (no CSS, old-browser friendly):
-    https://debound-linux.github.io/repo-browser-lite/
+    https://debound-linux.github.io/repo-lite/
 
 Modern Repo Browser:
     https://debound-linux.github.io/repo-browser/
