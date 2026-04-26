@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+    text-align: center;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 25px;
+    background-color: #111;
+    border-bottom: 2px solid #4b0082;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar img {
+    height: 40px;
+    width: 40px;
+}
+
+.nav-links a {
+    margin: 0 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #a020f0;
+}
+
+/* HERO */
+.hero {
+    background: url('YOUR-WALLPAPER-URL') center/cover no-repeat;
+    padding: 140px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    max-width: 900px;
+    margin: auto;
+}
+
+.purple {
+    color: #a020f0;
+}
+
+.hero-links a {
+    display: inline-block;
+    margin: 10px 15px;
+    color: #a020f0;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero-links a:hover {
+    color: #c060ff;
+}
+
+/* ABOUT BANNER */
+.about-banner {
+    background-color: #111;
+    padding: 50px 20px;
+    border-top: 2px solid #4b0082;
+    border-bottom: 2px solid #4b0082;
+    margin-top: 40px;
+}
+
+.about-banner h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #a020f0;
+}
+
+.about-banner p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* BOTTOM BANNER */
+.bottom-banner {
+    background-color: #0f0f0f;
+    padding: 20px 20px;
+    margin-top: 40px;
+    border-top: 2px solid #4b0082;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bottom-banner img.logo {
+    width: 45px;
+}
+
+.bottom-text h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.bottom-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.bottom-links a {
+    margin: 0 10px;
+    color: #a020f0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bottom-links a:hover {
+    color: #c060ff;
+}
+
+.github-logo {
+    width: 35px;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+.github-logo:hover {
+    opacity: 1;
+}

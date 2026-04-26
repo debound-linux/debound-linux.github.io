@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Debound Linux</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <div class="navbar">
+            <div class="nav-left">
+                <img src="assets/logo.png" alt="Debound Logo" />
+                <h2>Debound Linux</h2>
+            </div>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="download.html">Download</a>
+                <a href="https://debound-linux.github.io/repo-browser"
+                    >Repositories</a
+                >
+            </div>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero">
+            <h1>
+                An upcoming, powerful linux distribution that works on
+                <span class="purple">every pc</span>
+            </h1>
+
+            <div class="hero-links">
+                <a href="download.html">Download</a>
+                <a href="https://debound-linux.github.io/repo-browser">
+                    Browse Package Repo
+                </a>
+            </div>
+        </div>
+
+        <!-- ABOUT BANNER -->
+        <div class="about-banner">
+            <h2>What is Debound Linux?</h2>
+            <p>
+                Debound Linux is built with a single mission: to give old,
+                forgotten, 95‑era PCs a second life. Designed for efficiency and
+                longevity, Debound uses a lightweight userland, a minimal
+                kernel, and a clean package system to deliver modern performance
+                on classic hardware. Whether you're restoring a retro machine or
+                keeping legacy systems alive, Debound provides a fast, stable,
+                and reliable Linux experience without unnecessary bloat. Its
+                modular design ensures that even the weakest machines can run
+                smoothly, while still offering the flexibility and control that
+                Linux users expect.
+            </p>
+        </div>
+
+        <!-- DPM BANNER -->
+        <div class="about-banner">
+            <h2>The Debound Package Manager (DPM)</h2>
+            <p>
+                DPM is the lightweight package manager powering Debound Linux.
+                Built for simplicity and speed, it uses a minimal repository
+                format that anyone can host — no databases, no complex metadata,
+                and no server‑side software. A DPM repository can live on any
+                static hosting service, including GitHub itself, making package
+                distribution effortless and accessible. With its tiny footprint
+                and transparent structure, DPM keeps the system fast,
+                predictable, and easy to maintain, even on the oldest hardware.
+            </p>
+        </div>
+
+        <!-- REPOSITORY STRUCTURE BANNER -->
+        <div class="about-banner">
+            <h2>How DPM Repositories Work</h2>
+            <p>
+                DPM repositories are designed to be simple, transparent, and
+                easy to host. A repository is just a folder containing an
+                <code>index.json</code> file and a
+                <code>packages/</code> directory. The index lists all available
+                packages, while each package has its own JSON file describing
+                its version, download URL, signature, and dependencies. Package
+                files themselves can be hosted anywhere — GitHub Releases,
+                mirrors, or any static file server — making Debound’s ecosystem
+                lightweight and highly flexible.
+            </p>
+
+            <p><strong>Typical repository layout:</strong></p>
+
+            <pre>
+repo/
+ ├── index.json
+ └── packages/
+       ├── busybox.json
+       ├── musl.json
+       ├── grub.json
+       ├── dpm.json
+       └── nano.json
+            </pre>
+
+            <p>
+                This minimal structure allows anyone to create and host their
+                own DPM repository without special software or server
+                requirements. If you can host static files, you can host a
+                Debound repository.
+            </p>
+        </div>
+
+        <!-- FOOTER (BOTTOM BANNER) -->
+        <div class="bottom-banner">
+            <div class="bottom-left">
+                <img class="logo" src="assets/logo.png" alt="Debound Logo" />
+                <div class="bottom-text">
+                    <h3>Debound Linux</h3>
+                    <p>The upcoming modern distro for old PCs</p>
+                </div>
+            </div>
+
+            <div class="bottom-links">
+                <a href="download.html">Download</a>
+                <a href="https://debound-linux.github.io/repo-browser"
+                    >Repositories</a
+                >
+                <a href="https://github.com/debound-linux">
+                    <img
+                        class="github-logo"
+                        src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"
+                        alt="GitHub"
+                    />
+                </a>
+            </div>
+        </div>
+    </body>
+</html>

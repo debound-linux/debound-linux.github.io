@@ -1,0 +1,72 @@
+============================================================
+                    DEBOUND LINUX (TEXT EDITION)
+============================================================
+
+A lightweight Linux distribution designed to revive old and
+low-spec computers from the 90s and early 2000s. Debound Linux
+focuses on simplicity, speed, and minimalism.
+
+------------------------------------------------------------
+WHAT IS DEBOUND LINUX?
+------------------------------------------------------------
+
+Debound Linux is built to run efficiently on very old hardware.
+It uses a minimal userland, a small kernel, and a simple package
+system. No bloat, no heavy dependencies, just a clean and fast
+Linux experience.
+
+Even machines with extremely limited RAM and CPU power can run
+Debound smoothly.
+
+------------------------------------------------------------
+THE DEBOUND PACKAGE MANAGER (DPM)
+------------------------------------------------------------
+
+DPM is the lightweight package manager used by Debound Linux.
+
+Features:
+- Simple JSON-based repository format
+- No databases or server software required
+- Repositories can be hosted on GitHub or any static file host
+- Fast, predictable, and easy to maintain
+- Packages are .tar.gz archives with Ed25519 signatures
+
+To install a package:
+    dpm install <package>
+
+------------------------------------------------------------
+DOWNLOADS
+------------------------------------------------------------
+
+Modern download page:
+    https://debound-linux.github.io/modern/download.html
+
+Official repository index:
+    https://debound-linux.github.io/repo/index.json
+
+------------------------------------------------------------
+REPOSITORY BROWSERS
+------------------------------------------------------------
+
+Lite Repo Browser (no CSS, old-browser friendly):
+    https://debound-linux.github.io/repo-browser-lite/
+
+Modern Repo Browser:
+    https://debound-linux.github.io/repo-browser/
+
+------------------------------------------------------------
+SOURCE CODE
+------------------------------------------------------------
+
+GitHub Organization:
+    https://github.com/debound-linux
+
+------------------------------------------------------------
+NOTES
+------------------------------------------------------------
+
+This text version of the site is provided for users on very old
+hardware, text-only browsers, or systems without CSS/JS support.
+
+Debound Linux — lightweight by design.
+============================================================
