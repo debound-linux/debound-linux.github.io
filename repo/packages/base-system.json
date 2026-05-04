@@ -1,0 +1,9 @@
+{
+  "name": "base-system",
+  "version": "1.0.0",
+  "description": "Debound base system",
+  "depends": [],
+  "url": "https://github.com/debound-linux/base-system/releases/download/0.1.0/base-system.tar.gz",
+  "signature": "k9mH1FldNCr3bdq1ljstfIKXQZEtodkQv0EWlYJg2A84AVIGJLr3E/eG6xStGgrEMn+tQN6/fZiOqnIq/rxSAA==",
+  "source": "https://gitlab.alpinelinux.org/alpine/aports"
+}
