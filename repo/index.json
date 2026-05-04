@@ -1,6 +1,7 @@
 {
   "name": "Debound Official Repository",
   "packages": [
-    "nano"
+    "nano",
+    "base-system"
   ]
 }
